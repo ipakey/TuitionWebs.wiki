@@ -1,1 +1,1 @@
-The Den (Kettering) Ofsted Reg. Pacey Member  ![]( ![My Unicorn](https://github.com/unicorn.png).)
+The Den (Kettering) Ofsted Reg. Pacey Member  ![]( ![THE DEN LOGO](https://github.com/ipakey/theDenWebpage/tree/master/assets))
